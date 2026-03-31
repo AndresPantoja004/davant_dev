@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Davant | Building the Future</title>
+    <meta name="description" content="A landing page to showcase digital innovation and future technology." />
+    <!-- Google Fonts for Modern Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="app">
+      <!-- Background Decorative Elements -->
+      <div class="bg-shape shape-purple"></div>
+      <div class="bg-shape shape-blue"></div>
+      <div class="bg-shape shape-pink"></div>
+
+      <!-- Navigation -->
+      <nav class="navbar">
+        <a href="#" class="logo">Davant<span>.</span></a>
+        <div class="nav-links">
+          <a href="#features">Features</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <button class="btn btn-secondary nav-btn">Get Started</button>
+      </nav>
+
+      <!-- Hero Section -->
+      <main class="hero">
+        <div class="hero-content fade-in-up">
+          <div class="badge">
+            <span class="badge-dot"></span>
+            Version 2.0 is now live
+          </div>
+          <h1 class="hero-title">
+            The Next Generation of<br/>
+            <span class="text-gradient">Digital Experiences</span>
+          </h1>
+          <p class="hero-subtitle">
+            We build lightning-fast web applications with stunning modern aesthetics. 
+            Prepare to elevate your brand to the next dimension.
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" id="explore-btn">Explore Now</button>
+            <button class="btn btn-outline" id="learn-btn">Learn More</button>
+          </div>
+        </div>
+
+        <div class="hero-visual fade-in">
+          <!-- Central Abstract Representation using pure CSS -->
+          <div class="glass-card main-card">
+            <div class="card-glow"></div>
+            <div class="card-content">
+              <h3>System Status</h3>
+              <div class="status-row">
+                <span>Performance</span>
+                <div class="progress-bar"><div class="progress" style="width: 98%;"></div></div>
+              </div>
+              <div class="status-row">
+                <span>Uptime</span>
+                <div class="progress-bar"><div class="progress" style="width: 100%;"></div></div>
+              </div>
+              <div class="status-row">
+                <span>User Engine</span>
+                <div class="progress-bar"><div class="progress" style="width: 95%;"></div></div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="glass-card small-card float-anim-1">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-zap"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+            <span>Hyper Fast</span>
+          </div>
+
+          <div class="glass-card small-card float-anim-2">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-shield"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            <span>Secure</span>
+          </div>
+        </div>
+      </main>
+    </div>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
