@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/react';
 import { AuthProvider } from './context/AuthContext';
 import { ThemeProvider } from './context/ThemeContext';
 import Navbar from './components/Navbar';
@@ -26,6 +27,7 @@ function App() {
           </main>
           <Footer />
         </div>
+        <Analytics />
       </AuthProvider>
     </ThemeProvider>
   );
