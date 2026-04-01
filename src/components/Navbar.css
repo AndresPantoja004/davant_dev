@@ -35,24 +35,17 @@
   color: var(--color-primary);
 }
 
-/* Nav links - desktop */
-.nav-links {
+/* Desktop navigation links */
+.nav-desktop-links {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
   display: flex;
   align-items: center;
   gap: 2rem;
 }
 
-/* Hide mobile-only elements on desktop */
-.nav-mobile-header,
-.nav-mobile-user,
-.nav-mobile-label,
-.nav-mobile-links,
-.nav-mobile-actions,
-.nav-mobile-right {
-  display: none;
-}
-
-.nav-links > a:not(.btn) {
+.nav-desktop-links a {
   font-size: 0.9rem;
   font-weight: 500;
   color: var(--color-muted);
@@ -60,7 +53,7 @@
   position: relative;
 }
 
-.nav-links > a:not(.btn)::after {
+.nav-desktop-links a::after {
   content: '';
   position: absolute;
   bottom: -4px;
@@ -72,12 +65,22 @@
   transition: width 0.25s ease;
 }
 
-.nav-links > a:not(.btn):hover {
+.nav-desktop-links a:hover {
   color: var(--color-text);
 }
 
-.nav-links > a:not(.btn):hover::after {
+.nav-desktop-links a:hover::after {
   width: 100%;
+}
+
+/* Mobile menu panel (hidden on desktop) */
+.nav-links {
+  display: none;
+}
+
+/* Hide mobile-only elements on desktop */
+.nav-mobile-right {
+  display: none;
 }
 
 /* Right side - desktop */
@@ -194,6 +197,10 @@
     display: none;
   }
 
+  .nav-desktop-links {
+    display: none;
+  }
+
   .nav-mobile-right {
     display: flex;
     align-items: center;
@@ -210,12 +217,8 @@
     display: flex;
   }
 
-  /* Hide desktop links */
-  .nav-links > a:not(.btn) {
-    display: none;
-  }
-
   .nav-links {
+    display: flex;
     position: fixed;
     top: 0;
     right: 0;

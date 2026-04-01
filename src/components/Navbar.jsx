@@ -54,6 +54,13 @@ const Navbar = () => {
           <a href="#">Davant<span>.</span></a>
         </div>
 
+        {/* Desktop nav links */}
+        <div className="nav-desktop-links">
+          <a href="#services">Servicios</a>
+          <a href="#projects">Proyectos</a>
+          <a href="#pricing">Planes</a>
+        </div>
+
         <div className={`nav-links ${menuOpen ? 'nav-links--open' : ''}`}>
           <div className="nav-mobile-header">
             <span className="nav-mobile-brand">Davant<span>.</span></span>
