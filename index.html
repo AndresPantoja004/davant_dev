@@ -1,88 +1,158 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Davant | Building the Future</title>
-    <meta name="description" content="A landing page to showcase digital innovation and future technology." />
-    <!-- Google Fonts for Modern Typography -->
+
+    <!-- Primary SEO -->
+    <title>Davant Studio | Desarrollo Web, Software a Medida & Automatizaciones en Ecuador</title>
+    <meta name="description" content="Davant Studio — Empresa de desarrollo web, landing pages, tiendas online, apps móviles y automatizaciones con IA en Ecuador. Soluciones digitales económicas y profesionales para tu negocio." />
+    <meta name="keywords" content="desarrollo web Ecuador, crear página web, landing page económica, tienda online, e-commerce, software a medida, app móvil, automatización WhatsApp, chatbot, desarrollo web económico, diseño web profesional, SaaS, React, Node.js, Astro, Svelte, Davant Studio" />
+    <meta name="author" content="Davant Studio" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://davant.dev" />
+
+    <!-- Open Graph (Facebook, LinkedIn, WhatsApp) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Davant Studio | Desarrollo Web & Software a Medida" />
+    <meta property="og:description" content="Creamos páginas web, tiendas online, apps móviles y automatizaciones con IA. Soluciones digitales profesionales y económicas en Ecuador." />
+    <meta property="og:url" content="https://davant.dev" />
+    <meta property="og:site_name" content="Davant Studio" />
+    <meta property="og:image" content="https://davant.dev/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="es_EC" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Davant Studio | Desarrollo Web & Software a Medida" />
+    <meta name="twitter:description" content="Creamos páginas web, tiendas online, apps móviles y automatizaciones con IA. Soluciones profesionales y económicas." />
+    <meta name="twitter:image" content="https://davant.dev/og-image.png" />
+
+    <!-- Theme & Mobile -->
+    <meta name="theme-color" content="#7c3aed" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Davant Studio" />
+
+    <!-- Geo targeting -->
+    <meta name="geo.region" content="EC" />
+    <meta name="geo.placename" content="Ecuador" />
+
+    <!-- Structured Data: Organization -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Davant Studio",
+      "url": "https://davant.dev",
+      "logo": "https://davant.dev/vite.svg",
+      "description": "Estudio de desarrollo de software, páginas web, aplicaciones móviles y automatizaciones con inteligencia artificial en Ecuador.",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "availableLanguage": ["Spanish", "English"]
+      },
+      "sameAs": []
+    }
+    </script>
+
+    <!-- Structured Data: WebSite (enables sitelinks search) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Davant Studio",
+      "url": "https://davant.dev",
+      "description": "Desarrollo web, software a medida, e-commerce, apps móviles y automatizaciones en Ecuador."
+    }
+    </script>
+
+    <!-- Structured Data: Service offerings -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "Davant Studio",
+      "url": "https://davant.dev",
+      "description": "Desarrollo de sitios web, landing pages, tiendas online, aplicaciones móviles, SaaS y automatizaciones con IA.",
+      "priceRange": "$275 - $1999+",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Ecuador"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Planes de Desarrollo Web",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "name": "Starter - Landing Page",
+            "description": "Landing page de alto impacto con diseño responsivo, SEO básico y formulario de contacto.",
+            "price": "275",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Business - Sitio Corporativo",
+            "description": "Sitio corporativo completo con CMS, pagos integrados, SEO avanzado y blog dinámico.",
+            "price": "999",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "E-commerce - Tienda Online",
+            "description": "Tienda en línea con pasarela de pagos, gestión de inventario, carrito de compras y chatbot.",
+            "price": "1999",
+            "priceCurrency": "USD"
+          }
+        ]
+      }
+    }
+    </script>
+
+    <!-- Structured Data: FAQ -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cuánto cuesta crear una página web en Ecuador?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En Davant Studio, nuestros planes comienzan desde $275 + IVA para landing pages profesionales, $999 para sitios corporativos con CMS y $1,999 para tiendas online completas con pasarelas de pago."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué tecnologías usan para el desarrollo web?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Utilizamos tecnologías modernas como React, Astro, Svelte, Vue, Node.js, TypeScript, Supabase, y frameworks que garantizan velocidad, escalabilidad y seguridad."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Hacen aplicaciones móviles?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, desarrollamos aplicaciones móviles para iOS y Android usando React Native, enfocadas en experiencia de usuario y rendimiento."
+          }
+        }
+      ]
+    }
+    </script>
+
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   </head>
   <body>
-    <div id="app">
-      <!-- Background Decorative Elements -->
-      <div class="bg-shape shape-purple"></div>
-      <div class="bg-shape shape-blue"></div>
-      <div class="bg-shape shape-pink"></div>
-
-      <!-- Navigation -->
-      <nav class="navbar">
-        <a href="#" class="logo">Davant<span>.</span></a>
-        <div class="nav-links">
-          <a href="#features">Features</a>
-          <a href="#about">About</a>
-          <a href="#contact">Contact</a>
-        </div>
-        <button class="btn btn-secondary nav-btn">Get Started</button>
-      </nav>
-
-      <!-- Hero Section -->
-      <main class="hero">
-        <div class="hero-content fade-in-up">
-          <div class="badge">
-            <span class="badge-dot"></span>
-            Version 2.0 is now live
-          </div>
-          <h1 class="hero-title">
-            The Next Generation of<br/>
-            <span class="text-gradient">Digital Experiences</span>
-          </h1>
-          <p class="hero-subtitle">
-            We build lightning-fast web applications with stunning modern aesthetics. 
-            Prepare to elevate your brand to the next dimension.
-          </p>
-          <div class="hero-actions">
-            <button class="btn btn-primary" id="explore-btn">Explore Now</button>
-            <button class="btn btn-outline" id="learn-btn">Learn More</button>
-          </div>
-        </div>
-
-        <div class="hero-visual fade-in">
-          <!-- Central Abstract Representation using pure CSS -->
-          <div class="glass-card main-card">
-            <div class="card-glow"></div>
-            <div class="card-content">
-              <h3>System Status</h3>
-              <div class="status-row">
-                <span>Performance</span>
-                <div class="progress-bar"><div class="progress" style="width: 98%;"></div></div>
-              </div>
-              <div class="status-row">
-                <span>Uptime</span>
-                <div class="progress-bar"><div class="progress" style="width: 100%;"></div></div>
-              </div>
-              <div class="status-row">
-                <span>User Engine</span>
-                <div class="progress-bar"><div class="progress" style="width: 95%;"></div></div>
-              </div>
-            </div>
-          </div>
-          
-          <div class="glass-card small-card float-anim-1">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-zap"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
-            <span>Hyper Fast</span>
-          </div>
-
-          <div class="glass-card small-card float-anim-2">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-shield"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
-            <span>Secure</span>
-          </div>
-        </div>
-      </main>
-    </div>
-    <script type="module" src="/main.js"></script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

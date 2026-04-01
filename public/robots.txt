@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://davant.dev/sitemap.xml
